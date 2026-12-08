@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "muzli",
+  "version": "1.0.0",
+  "description": "Stop getting the same AI-made page. Your AI looks at the best real design on Muzli before it builds, and can put the result online.",
+  "author": {
+    "name": "Muzli",
+    "email": "info@muz.li",
+    "url": "https://muz.li"
+  },
+  "homepage": "https://muz.li/mcp/",
+  "repository": "https://github.com/muzlix/muzli-skill",
+  "license": "MIT",
+  "keywords": ["design", "design-inspiration", "references", "web-design", "landing-pages", "ui", "branding", "color", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Muzli",
+        "shortDescription": "Real-world design references",
+        "longDescription": "Muzli shows your AI what designers are making right now before it designs a page, a screen or a site. It asks Muzli for real work that fits the brief, picks the closest references, tells you what it takes from each and where it found them, then builds a page of its own. It can also put a finished page online at its own muzli.space address.",
+        "developerName": "Muzli",
+        "category": "Creativity",
+        "capabilities": ["Find design references", "Search design work", "Browse design collections", "Find designs by colour", "Publish a static page"],
+        "websiteURL": "https://muz.li/mcp/",
+        "supportURL": "https://muz.li/contact/",
+        "privacyPolicyURL": "https://muz.li/privacy/",
+        "termsOfServiceURL": "https://muz.li/terms/",
+        "defaultPrompt": [
+          "Design a landing page for my coffee roastery that doesn't look AI-made.",
+          "Find real SaaS pricing pages and tell me what each one does well.",
+          "Put this page online so I can send the link to my client."
+        ],
+        "brandColor": "#FF1677",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

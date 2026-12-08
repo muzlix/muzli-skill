@@ -1,0 +1,19 @@
+{
+  "name": "muzli",
+  "description": "Muzli for AI tools: real design references and free hosting for what you build.",
+  "owner": {
+    "name": "Muzli",
+    "email": "info@muz.li"
+  },
+  "plugins": [
+    {
+      "name": "muzli",
+      "source": "./",
+      "description": "Stop getting the same AI-made page. Your AI looks at the best real design on Muzli before it builds, and can put the result online.",
+      "homepage": "https://muz.li/mcp/",
+      "repository": "https://github.com/muzlix/muzli-skill",
+      "license": "MIT",
+      "category": "design"
+    }
+  ]
+}

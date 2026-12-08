@@ -1,0 +1,15 @@
+{
+  "name": "muzli",
+  "displayName": "Muzli",
+  "version": "1.0.0",
+  "description": "Stop getting the same AI-made page. Your AI looks at the best real design on Muzli before it builds, and can put the result online.",
+  "author": {
+    "name": "Muzli",
+    "email": "info@muz.li"
+  },
+  "homepage": "https://muz.li/mcp/",
+  "repository": "https://github.com/muzlix/muzli-skill",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["design", "design-inspiration", "references", "web-design", "landing-pages", "ui", "branding", "color", "mcp"]
+}

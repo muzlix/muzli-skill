@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "muzli",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Stop getting the same AI-made page. Your AI looks at the best real design on Muzli before it builds, and can put the result online.",
   "author": {
     "name": "Muzli",

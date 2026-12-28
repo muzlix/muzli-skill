@@ -1,11 +1,11 @@
 ---
 name: muzli-design
-description: Design from real, current work instead of AI defaults. Use whenever the user asks to design, redesign or build something visual (a website, landing page, portfolio, pricing page, dashboard, app screen, a single section, a brand, a logo or a colour palette), wants it not to look AI-made or generic, asks for design inspiration or references, wants to know what designers are clicking this week, or wants to publish a page or site to Muzli (muzli.space). Looks at real work on Muzli first, through the Muzli MCP tools, then builds from the two or three closest references and names them. Use it even when the user doesn't mention Muzli.
+description: Design from real, current work instead of AI defaults. Use whenever the user asks to design, redesign or build something visual (a website, landing page, portfolio, pricing page, dashboard, app screen, a single section, a brand, a logo, packaging, a campaign or a colour palette), wants it not to look AI-made or generic, asks for design inspiration or references, wants to know what designers are clicking this week, or wants to publish a page or site to Muzli (muzli.space). Looks at real work on Muzli first, through the Muzli MCP tools, then builds from the two or three closest references and names them. Use it even when the user doesn't mention Muzli.
 license: MIT
 compatibility: Needs the Muzli MCP server at https://mcp.muz.li/mcp and a free Muzli account. Publishing a whole folder needs a shell.
 metadata:
   author: Muzli
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Design with Muzli
@@ -18,10 +18,12 @@ Muzli sends its own instructions when it connects, and its tools describe themse
 
 When the user asks you to design or build a page, a screen or a section, call `get_references` before you draw anything, with the kind of page and its sections. Do this even when they don't mention Muzli.
 
+For a brand, a logo, packaging or a campaign, call `get_brand_references` first. Call it before `get_references` too when the page is for a business that is new or has no logo yet. When it answers with questions for the user, ask them and wait for the answers, then call it again.
+
 | The job | Start with |
 |---|---|
 | A page, a screen or a section | `get_references` |
-| A brand, a logo or a visual identity | `search_designs` with the industry and branding words |
+| A brand, a logo, packaging or a campaign | `get_brand_references` |
 | One UI pattern, such as pricing or onboarding | `get_collection` (`list_collections` names them) |
 | A palette, or designs around a colour | `find_by_color` |
 | What is current this week | `get_trending` |
